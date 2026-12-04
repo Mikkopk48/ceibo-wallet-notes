@@ -2,6 +2,10 @@
 
 ## Notas en Excalidraw
 
+### Glosario de Dominio 4
+
+[![Glosario de Dominio 4](pngs-generados/Glosario%20de%20Dominio%204.png)](https://raw.githubusercontent.com/Mikkopk48/ceibo-wallet-notes/main/pngs-generados/Glosario%20de%20Dominio%204.png)
+
 ### Glosario de Dominio 3
 
 [![Glosario de Dominio 3](pngs-generados/Glosario%20de%20Dominio%203.png)](https://raw.githubusercontent.com/Mikkopk48/ceibo-wallet-notes/main/pngs-generados/Glosario%20de%20Dominio%203.png)
